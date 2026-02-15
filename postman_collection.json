@@ -1,0 +1,325 @@
+{
+  "info": {
+    "_postman_id": "22e81269-a3cb-41f6-bc5b-820f90ddfcd6",
+    "name": "Smart Reconciliation API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "45529532"
+  },
+  "item": [
+    {
+      "name": "Register",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"username\": \"testuser\",\r\n  \"email\": \"test@example.com\",\r\n  \"password\": \"password123\",\r\n  \"role\": \"Admin\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"test@example.com\",\r\n  \"password\": \"password123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Preview",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTE0MTlkNjFmNTM5M2YyN2ZkOWI2NCIsInJvbGUiOiJBZG1pbiIsImlhdCI6MTc3MTEyNzMyNywiZXhwIjoxNzcxMjEzNzI3fQ.cBMEez13iR2gv1m_NulCp6mZYkWaGaL9zuMOBYYtx4Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "16155d39-2d59-4a4d-948b-0186ede85f3f",
+              "src": "/C:/Users/suba/Documents/sampletest.xlsx"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/upload/preview",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "upload",
+            "preview"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Getfiles",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTE0MTlkNjFmNTM5M2YyN2ZkOWI2NCIsInJvbGUiOiJBZG1pbiIsImlhdCI6MTc3MTEyNzMyNywiZXhwIjoxNzcxMjEzNzI3fQ.cBMEez13iR2gv1m_NulCp6mZYkWaGaL9zuMOBYYtx4Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "74d530fc-1798-42f5-952b-a55f45233b70",
+              "src": "/C:/Users/suba/Documents/sampletest.xlsx",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/upload/my-files",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "upload",
+            "my-files"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dashboard",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTE0MTlkNjFmNTM5M2YyN2ZkOWI2NCIsInJvbGUiOiJBZG1pbiIsImlhdCI6MTc3MTEyNzMyNywiZXhwIjoxNzcxMjEzNzI3fQ.cBMEez13iR2gv1m_NulCp6mZYkWaGaL9zuMOBYYtx4Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "file",
+          "file": {
+            "src": ""
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/dashboard/6991466be3c9dedd7c2fb017",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "dashboard",
+            "6991466be3c9dedd7c2fb017"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetReconcile",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTE0MTlkNjFmNTM5M2YyN2ZkOWI2NCIsInJvbGUiOiJBZG1pbiIsImlhdCI6MTc3MTEyNzMyNywiZXhwIjoxNzcxMjEzNzI3fQ.cBMEez13iR2gv1m_NulCp6mZYkWaGaL9zuMOBYYtx4Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/reconcile/6991466be3c9dedd7c2fb017",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "reconcile",
+            "6991466be3c9dedd7c2fb017"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EditRecords",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTE0MTlkNjFmNTM5M2YyN2ZkOWI2NCIsInJvbGUiOiJBZG1pbiIsImlhdCI6MTc3MTEyNzMyNywiZXhwIjoxNzcxMjEzNzI3fQ.cBMEez13iR2gv1m_NulCp6mZYkWaGaL9zuMOBYYtx4Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"amount\":5000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/reconcile/edit/6990a1f7b6b21c5d2419830c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "reconcile",
+            "edit",
+            "6990a1f7b6b21c5d2419830c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Audit",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTE0MTlkNjFmNTM5M2YyN2ZkOWI2NCIsInJvbGUiOiJBZG1pbiIsImlhdCI6MTc3MTEyNzMyNywiZXhwIjoxNzcxMjEzNzI3fQ.cBMEez13iR2gv1m_NulCp6mZYkWaGaL9zuMOBYYtx4Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/audit/6990a1f7b6b21c5d2419830c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "audit",
+            "6990a1f7b6b21c5d2419830c"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
